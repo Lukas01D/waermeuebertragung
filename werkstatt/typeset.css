@@ -1,0 +1,35 @@
+:root {--formula-bold:1;}
+.inline-formula {display:inline-flex;align-items:center;height:1em;vertical-align:middle;line-height:1;max-width:100%;}
+math {font-weight:400 !important;font-synthesis:none;-webkit-text-stroke:calc(.024em * var(--formula-bold)) currentColor;}
+@media print {
+  math,math * {font-weight:calc(400 + 300 * var(--formula-bold)) !important;font-synthesis:weight;-webkit-text-stroke:0;}
+}
+math:not([display="block"]) {font-size:1em !important;}
+math mfrac > * {font-size:.9em !important;math-style:normal;math-depth:0;}
+.formula math mfrac > *,math[display="block"] mfrac > * {font-size:1em !important;}
+math mfrac {margin-inline:.08em;}
+.inline-formula math {vertical-align:-.18em;}
+.inline-formula math mfrac > * {font-size:.65em !important;math-style:normal;math-depth:0;}
+math .math-dot-mark {background-color:currentColor;border-radius:50%;-webkit-text-stroke:0;}
+blockquote.example-box .formula {font-size:95%;margin-block:.35em;padding-block:.15em;}
+blockquote.example-box math[display="block"] {margin-block:.35em;}
+blockquote .lesson-figure {max-width:100%;width:fit-content;margin-block:.65em;}
+blockquote .lesson-figure img {width:auto;max-width:100%;height:auto;}
+.pilot-field-error {line-height:1.9;overflow-wrap:anywhere;}
+.pilot-changed-parameters,.pilot-previous-parameters>div {line-height:2;}
+.prose-name {white-space:nowrap;hyphens:none;overflow-wrap:normal;}
+.lesson-figure:has(img[src*="skizze_charakteristische_laenge"]) {max-width:520px;margin-inline:auto;}
+@media screen {
+  .inline-formula math {position:relative;top:-.05em;-webkit-text-stroke:calc(.034em * var(--formula-bold)) currentColor;}
+  .inline-formula math mfrac > * {font-size:.75em !important;}
+    td .inline-formula math mfrac > * {font-size:.65em !important;}
+}
+html {hyphenate-limit-chars:7 3 3;-webkit-hyphenate-limit-before:3;-webkit-hyphenate-limit-after:3;}
+figcaption,.lesson-table :is(th,td),.lesson-table :is(th,td) * {hyphens:manual !important;-webkit-hyphens:manual !important;}
+@media screen {
+  blockquote .lesson-figure:has(img[src*="skizze_prozessor"]) {width:100%;}
+  blockquote .lesson-figure:has(img[src*="skizze_prozessor"]) img {width:100%;}
+}
+@media print {
+  blockquote.example-box > :first-child {break-after:avoid;}
+}

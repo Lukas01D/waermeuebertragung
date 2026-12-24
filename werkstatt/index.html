@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de">
+  <head><script>/* eigener Lernstand je Fassung */(()=>{const v="werkstatt/",P=Storage.prototype,g=P.getItem,s=P.setItem,r=P.removeItem;P.getItem=function(k){return g.call(this,v+k)};P.setItem=function(k,w){return s.call(this,v+k,w)};P.removeItem=function(k){return r.call(this,v+k)}})()</script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#0b1f33" />
+    <meta name="description" content="" data-i18n-content="attr_0301" />
+    <title data-i18n="html_0249"></title>
+    <link rel="stylesheet" href="styles.css?v=r16-20261223" />
+    <link rel="stylesheet" href="audit.css?v=r72-20261014" />
+    <link rel="stylesheet" href="pilot.css?v=r10-20261025" />
+    <link rel="stylesheet" href="workspace.css?v=r72-20261014" />
+    <link rel="stylesheet" href="design.css?v=r72-20261014" />
+    <link rel="stylesheet" href="runde6-review.css?v=r16-20261223" />
+    <link rel="stylesheet" href="runde6-pilot.css?v=r10-20261025" />
+    <link rel="stylesheet" href="runde6-experiments.css?v=r72-20261014" />
+    <link rel="stylesheet" href="runde6-release.css?v=r72-20261014" />
+    <link rel="stylesheet" href="runde61-math.css?v=r72-20261014" />
+    <link rel="stylesheet" href="runde7-layout.css?v=r72-20261014" />
+    <link rel="stylesheet" href="fonts.css?v=r72-20261014" />
+    <link rel="stylesheet" href="typeset.css?v=r14b-20261110" />
+    <link rel="stylesheet" href="runde10.css?v=r12-n2-20261104" />
+    <link rel="stylesheet" href="runde11.css?v=r12-n1-20261104" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1f33'/%3E%3Ctext x='4' y='22' font-size='15' fill='%2356c4dd'%3EWÜ%3C/text%3E%3C/svg%3E" />
+    <style>html:not([data-wue-ready]) .app-shell,html:not([data-wue-ready]) .skip-link,html:not([data-wue-ready]) #content-notice { display:none!important; } #boot-loading { padding:3rem; color:#173d5e; font-family:"Fira Sans",sans-serif; } html[data-wue-ready] #boot-loading { display:none; }</style>
+  </head>
+  <body>
+    <p id="boot-loading" role="status">Lernzentrum wird geladen …</p>
+    <script>try{if(localStorage.getItem("wue-conduction-v04-draft-20260929-language")==="en"){document.documentElement.lang="en";document.getElementById("boot-loading").textContent="Loading the learning centre …";}}catch{}</script>
+    <div class="audit-banner" id="content-notice" hidden></div>
+    <a class="skip-link" href="#main-content"><span data-i18n="html_0250"></span></a>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="" data-i18n-aria-label="attr_0302">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">WÜ</div>
+          <div>
+            <div class="eyebrow"><span data-i18n="html_0251"></span></div>
+            <div class="brand-title"><span data-i18n="html_0252"></span></div>
+          </div>
+        </div>
+
+        <div class="runde6-release"><span data-i18n="r6_release_label"></span><a href="aenderungsprotokoll.html"><span data-i18n="r6_release_changes"></span></a><a href="../"><span data-i18n="site_links_label"></span></a></div>
+
+        <section class="progress-card" aria-labelledby="progress-title">
+          <div class="progress-head">
+            <div>
+              <div class="eyebrow" id="progress-title"><span data-i18n="html_0253"></span></div>
+              <strong id="progress-label"></strong>
+            </div>
+            <span class="progress-percent" id="progress-percent" hidden>0 %</span>
+          </div>
+          <div class="progress-track" hidden role="progressbar" aria-label="" data-i18n-aria-label="attr_0303" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span id="progress-bar"></span>
+          </div>
+          <div class="progress-detail"><span id="mastery-count"></span><span id="open-count"><span data-i18n="html_0256"></span></span></div>
+          <div class="track-progress" aria-label="" data-i18n-aria-label="attr_0304">
+            <span id="core-progress"></span>
+            <span id="exercise-progress" hidden></span>
+          </div>
+        </section>
+
+        <label class="search-box">
+          <span class="sr-only"><span data-i18n="html_0258"></span></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" /></svg>
+          <input id="lesson-search" type="search" placeholder="" data-i18n-placeholder="attr_0305" autocomplete="off" />
+        </label>
+
+        <nav class="lesson-nav" id="lesson-nav" aria-label="" data-i18n-aria-label="app_0009"></nav>
+
+        <details class="runde6-progress-menu"><summary data-i18n="r6_progress_menu"></summary><div class="sidebar-actions">
+          <button class="ghost-button" id="export-progress" type="button"><span data-i18n="html_0259"></span></button>
+          <button class="ghost-button file-button" id="import-progress-button" type="button"><span data-i18n="html_0260"></span></button>
+          <input id="import-progress" type="file" accept="application/json,.json" hidden />
+        </div></details>
+      </aside>
+
+      <main class="main-area" id="main-content" tabindex="-1">
+        <header class="topbar">
+          <button class="icon-button menu-button" id="menu-button" type="button" aria-label="" data-i18n-aria-label="attr_0306" aria-controls="sidebar" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="crumbs">
+            <span id="current-id"></span>
+            <span aria-hidden="true">/</span>
+            <span id="current-short-title"><span data-i18n="html_0261"></span></span>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-button language-toggle" id="language-toggle" type="button" aria-label="" data-language-toggle>DE | EN</button>
+            <span class="save-state" id="save-state" aria-live="polite"><span data-i18n="app_0001"></span></span>
+          </div>
+        </header>
+
+        <div class="workspace-scroll" id="workspace-scroll" tabindex="0">
+        <header id="topic-header">            <div class="lesson-intro">
+              <div>
+                <div class="lesson-kicker" id="lesson-kicker">THEMA 1</div>
+                <h1 id="lesson-title"><span data-i18n="html_0263"></span></h1>
+
+              </div>
+            </div>
+
+            <div class="lesson-tabs"><div class="lesson-mode-tabs" role="tablist" aria-label="" data-i18n-aria-label="attr_0308">
+              <button class="tab is-active" data-topic-view="input" id="tab-input" type="button" role="tab" aria-selected="true" aria-controls="input-view"><span data-i18n="html_0265"></span></button>
+              <button class="tab" data-topic-view="practice" id="tab-practice" type="button" role="tab" aria-selected="false" aria-controls="practice-view"><span data-i18n="topic_0238"></span></button>
+                <button class="tab" type="button" id="review-tab-quiz" role="tab" aria-controls="review-quiz-view" aria-selected="true" data-review-mode="quiz"><span data-i18n="html_0299"></span></button>
+                <button class="tab" type="button" id="review-tab-transfer" role="tab" aria-controls="review-transfer-view" aria-selected="false" data-review-mode="transfer"><span data-i18n="html_0300"></span></button>
+                <button class="tab" type="button" id="review-tab-self" role="tab" aria-controls="review-self-view" aria-selected="false" data-review-mode="self"><span data-i18n="html_0292"></span></button>
+            </div></div>
+
+</header>
+        <div class="learning-layout" id="learning-view" tabindex="-1">
+          <article class="lesson-panel" id="lesson-content" tabindex="-1">
+            <section id="input-view" class="tab-view lesson-body" role="tabpanel" aria-labelledby="tab-input"></section>
+            <section id="practice-view" class="tab-view lesson-body" role="tabpanel" aria-labelledby="tab-practice" hidden></section>
+            <div class="learning-review-link"><span><span data-i18n="html_0266"></span></span><button id="learn-to-review" class="text-button" type="button"><span data-i18n="html_0267"></span></button></div>
+
+            <footer class="lesson-footer">
+              <button class="text-button" id="previous-lesson" type="button"><span data-i18n="html_0268"></span></button>
+              <button class="primary-button" id="next-lesson" type="button"></button>
+            </footer>
+          </article>
+
+          <aside class="study-rail" aria-label="" data-i18n-aria-label="attr_0309" tabindex="0">
+            <section class="tool-card notes-card">
+              <label class="field-label" id="notes-title" for="topic-notes"></label>
+              <p class="field-help" id="notes-help"></p>
+              <textarea id="topic-notes" rows="6"></textarea>
+              <button class="primary-button full-width" id="copy-notes-prompt" type="button"><span data-i18n="app_0116"></span></button>
+              <p class="field-help" id="notes-ki-hint" role="status" hidden></p>
+            </section>
+
+            <section class="tool-card download-card">
+              <div class="eyebrow"><span data-i18n="html_0271"></span></div>
+              <a data-lesson-download="python" href="01_conduction/conduction_plane.py" download><span data-i18n="html_0272"></span></a>
+              <div id="document-downloads"></div>
+            </section>
+          </aside>
+        </div>
+
+        <section class="review-center review-redesign" id="review-center" tabindex="0" hidden>
+          <div id="review-overview">
+          <header class="review-hero">
+            <div>
+              <div class="lesson-kicker"><span data-i18n="html_0274"></span></div>
+              <h1><span data-i18n="app_0077"></span></h1>
+              <p><span data-i18n="html_0275"></span></p>
+            </div>
+
+          </header>
+
+          <section id="quiz-dashboard" aria-label="" data-i18n-aria-label="attr_0310"></section>
+          <details class="review-details">
+            <summary><span data-i18n="html_0276"></span><span><span data-i18n="html_0277"></span></span></summary>
+            <div class="review-details-body"><p><span data-i18n="html_0278"></span></p>
+          <div class="review-stats" aria-label="" data-i18n-aria-label="attr_0311">
+            <article class="stat-card primary-stat">
+              <div class="stat-ring" id="readiness-ring"><span id="readiness-value">0 %</span></div>
+              <div><span class="stat-label"><span data-i18n="html_0279"></span></span><strong id="readiness-text"><span data-i18n="app_0038"></span></strong><small><span data-i18n="html_0280"></span></small></div>
+            </article>
+            <article class="stat-card"><span class="stat-label"><span data-i18n="html_0281"></span></span><strong id="assessed-stat">0 / 1</strong><small id="assessed-detail"><span data-i18n="app_0042"></span></small></article>
+            <article class="stat-card"><span class="stat-label"><span data-i18n="html_0282"></span></span><strong id="quality-stat">0 %</strong><small><span data-i18n="html_0283"></span></small></article>
+            <article class="stat-card"><span class="stat-label"><span data-i18n="html_0284"></span></span><strong id="core-review-stat">0 %</strong><small><span data-i18n="html_0285"></span></small></article>
+            <article class="stat-card" hidden><span class="stat-label"><span data-i18n="html_0286"></span></span><strong id="exercise-review-stat">0 %</strong><small><span data-i18n="html_0287"></span></small></article>
+            <article class="stat-card"><span class="stat-label"><span data-i18n="html_0288"></span></span><strong id="next-focus-stat"></strong><small id="next-focus-detail"><span data-i18n="html_0289"></span></small></article>
+          </div>
+
+          <section class="review-analysis" aria-labelledby="analysis-title">
+            <div class="analysis-head">
+              <div><div class="eyebrow"><span data-i18n="html_0290"></span></div><h2 id="analysis-title"><span data-i18n="html_0291"></span></h2></div>
+              <div class="distribution" id="review-distribution" aria-label="" data-i18n-aria-label="attr_0312"></div>
+            </div>
+            <div class="review-bars" id="review-bars"></div>
+          </section>
+
+          <section class="review-list-section" aria-labelledby="review-list-title">
+            <div class="analysis-head">
+              <div><div class="eyebrow"><span data-i18n="html_0292"></span></div><h2 id="review-list-title"><span data-i18n="html_0293"></span></h2></div>
+              <p><span data-i18n="html_0294"></span></p>
+            </div>
+            <div class="review-list" id="review-list"></div>
+          </section>
+            </div>
+          </details>
+          </div>
+          <article id="review-workspace" class="review-workspace" hidden>
+
+            <section id="review-quiz-view" class="review-content lesson-body" role="tabpanel" aria-labelledby="review-tab-quiz" tabindex="-1"></section>
+            <section id="review-transfer-view" class="review-content lesson-body" role="tabpanel" aria-labelledby="review-tab-transfer" tabindex="-1" hidden></section>
+            <section id="review-self-view" class="review-content lesson-body" role="tabpanel" aria-labelledby="review-tab-self" tabindex="-1" hidden></section>
+          </article>
+        </section>
+        </div>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="sprachen.js?v=r16-20261223"></script>
+    <script src="i18n.js?v=r12b-20261104"></script>
+    <script src="01_conduction/lesson.js?v=r12-20261104"></script>
+    <script src="math.js?v=r14-20261110"></script>
+    <script src="01_conduction/quiz.js?v=r12-20261104"></script>
+    <script src="01_conduction/handout.js?v=r12-20261104"></script>
+    <!-- topic-data:start -->
+    <script src="01_conduction/en/content.js?v=r16-20261223"></script>
+    <script src="02_convection/lesson.js?v=r16-20261223"></script>
+    <script src="02_convection/handout.js?v=r16-20261223"></script>
+    <script src="02_convection/quiz.js?v=r16-20261223"></script>
+    <script src="02_convection/controls.js?v=r16-20261223"></script>
+    <script src="02_convection/en/content.js?v=r16-20261223"></script>
+    <script src="03_radiation/lesson.js?v=r16-20261223"></script>
+    <script src="03_radiation/handout.js?v=r16-20261223"></script>
+    <script src="03_radiation/quiz.js?v=r16-20261223"></script>
+    <script src="03_radiation/controls.js?v=r16-20261223"></script>
+    <script src="03_radiation/en/content.js?v=r16-20261223"></script>
+    <script src="04_biot/lesson.js?v=r16-20261223"></script>
+    <script src="04_biot/handout.js?v=r16-20261223"></script>
+    <script src="04_biot/quiz.js?v=r16-20261223"></script>
+    <script src="04_biot/controls.js?v=r16-20261223"></script>
+    <script src="04_biot/en/content.js?v=r16-20261223"></script>
+    <script src="05_waermequellen/lesson.js?v=r16-20261223"></script>
+    <script src="05_waermequellen/handout.js?v=r16-20261223"></script>
+    <script src="05_waermequellen/quiz.js?v=r16-20261223"></script>
+    <script src="05_waermequellen/controls.js?v=r16-20261223"></script>
+    <script src="05_waermequellen/en/content.js?v=r16-20261223"></script>
+    <script src="06_waermedurchgang/lesson.js?v=r16-20261223"></script>
+    <script src="06_waermedurchgang/handout.js?v=r16-20261223"></script>
+    <script src="06_waermedurchgang/quiz.js?v=r16-20261223"></script>
+    <script src="06_waermedurchgang/controls.js?v=r16-20261223"></script>
+    <script src="06_waermedurchgang/en/content.js?v=r16-20261223"></script>
+    <script src="07_waermeuebertrager/lesson.js?v=r16-20261223"></script>
+    <script src="07_waermeuebertrager/handout.js?v=r16-20261223"></script>
+    <script src="07_waermeuebertrager/quiz.js?v=r16-20261223"></script>
+    <script src="07_waermeuebertrager/controls.js?v=r16-20261223"></script>
+    <script src="07_waermeuebertrager/en/content.js?v=r16-20261223"></script>
+    <script src="08_kondensation/lesson.js?v=r16-20261223"></script>
+    <script src="08_kondensation/handout.js?v=r16-20261223"></script>
+    <script src="08_kondensation/quiz.js?v=r16-20261223"></script>
+    <script src="08_kondensation/controls.js?v=r16-20261223"></script>
+    <script src="08_kondensation/en/content.js?v=r16-20261223"></script>
+    <!-- topic-data:end -->
+    <script src="topics.js?v=r16-20261223"></script>
+    <script src="wissenstest.js?v=r72-20261014"></script>
+    <script src="workload.js?v=r72-20261014"></script>
+    <script src="simulation-examples.js?v=r72-20261014"></script>
+    <script src="convection-examples.js?v=r72-20261014"></script>
+    <script src="radiation-examples.js?v=r15-20261115"></script>
+    <script src="themen4-8-examples.js?v=r18-20261224"></script>
+    <script src="parameter-help.js?v=r16-20261223"></script>
+    <script src="numeric-input.js?v=r16-20261223"></script>
+  <script src="pilot.js?v=r16-20261223"></script>
+    <script src="topic.js?v=r16-20261223"></script>
+    <script src="downloads.js?v=r72-20261014"></script>
+    <script src="app.js?v=r16-20261223"></script>
+    <script src="runde6-layout.js?v=r16-20261223"></script>
+    <script src="simulation-layout.js?v=r72-20261014"></script>
+    <script src="bootstrap-ready.js?v=r72-20261014"></script>
+  </body>
+</html>

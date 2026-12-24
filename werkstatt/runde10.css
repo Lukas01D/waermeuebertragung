@@ -1,0 +1,30 @@
+.simulation-introduction {margin-bottom:1.5rem;}
+.simulation-sketch-row {display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;}
+.simulation-sketch-row > * {min-width:0;}
+@media(min-width:1000px) {
+  .simulation-sketch-row {grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--sketch-min-width,1000px)),1fr));}
+}
+@media print, (min-width:1000px) {
+  .lesson-table-wide {table-layout:fixed;}
+  .lesson-table-wide :is(th,td):first-child {width:24%;white-space:nowrap;hyphens:none;}
+  .lesson-table-wide :is(th,td):nth-child(2) {width:25%;}
+  .lesson-table-wide :is(th,td):nth-child(3) {width:26%;}
+}
+@media print {
+    .lesson-table-wide :is(th,td):first-child {white-space:normal;overflow-wrap:anywhere;hyphens:auto;}
+}
+.reference-model-section .pilot-additional-plots {display:block;margin-top:1rem;}
+.reference-model-section .pilot-additional-plots figure {margin:0;}
+.reference-model-section .pilot-additional-plots img {display:block;width:100%;max-width:660px;height:auto;margin-inline:auto;}
+.reference-model-section .pilot-additional-plots figcaption {text-align:center;color:var(--muted);font-size:.82rem;}
+#practice-view .python-pilot[data-compact] .pilot-value-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem .7rem;}
+#practice-view .python-pilot[data-compact] .pilot-value-grid :is(.pilot-frame-values,dl) {display:contents;}
+#practice-view .python-pilot[data-compact] .pilot-value-grid dl > div {display:grid;min-width:0;grid-row:span 2;grid-template-rows:subgrid;row-gap:.05rem;}
+#practice-view .python-pilot[data-compact] .pilot-value-grid dd {white-space:normal;overflow-wrap:anywhere;}
+@media(max-width:600px) {
+  #practice-view .python-pilot[data-compact] .pilot-value-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+.application-actions .primary-button.is-empty {opacity:.5;}
+.application-actions .primary-button.is-empty:hover {background:var(--blue);}
+.experiment-reset-button {margin-top:1rem;}
+.experiment-reset-button[aria-disabled="true"] {opacity:.45;cursor:default;}

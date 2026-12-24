@@ -1,0 +1,7 @@
+@font-face{font-family:'Fira Sans';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/FiraSans-Regular.woff2') format('woff2');}
+@font-face{font-family:'Fira Sans';font-weight:400;font-style:italic;font-display:swap;src:url('fonts/FiraSans-Italic.woff2') format('woff2');}
+@font-face{font-family:'Fira Sans';font-weight:600;font-style:normal;font-display:swap;src:url('fonts/FiraSans-SemiBold.woff2') format('woff2');}
+@font-face{font-family:'Fira Sans';font-weight:700;font-style:normal;font-display:swap;src:url('fonts/FiraSans-Bold.woff2') format('woff2');}
+@font-face{font-family:'Fira Math';font-display:swap;src:url('fonts/FiraMath-Regular.woff2') format('woff2');}
+html,body,button,input,select,textarea,code,pre {font-family:'Fira Sans',sans-serif !important;}
+math,.formula math,.inline-formula math,math * {font-family:'Fira Math',math !important;}

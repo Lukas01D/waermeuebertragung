@@ -1,0 +1,94 @@
+{
+  "models": {
+    "steady": {
+      "python": "01_conduction/conduction_plane.py",
+      "notebook": "01_conduction/conduction_plane.ipynb"
+    },
+    "unsteady": {
+      "python": "01_conduction/unsteady_state.py",
+      "notebook": "01_conduction/unsteady_state.ipynb"
+    },
+    "heat2d": {
+      "python": "01_conduction/heat_transfer_2d.py",
+      "notebook": "01_conduction/heat_transfer_2d.ipynb"
+    },
+    "convection_no_fin": {
+      "python": "02_convection/non_fin.py",
+      "notebook": "02_convection/non_fin.ipynb"
+    },
+    "convection_fin": {
+      "python": "02_convection/fin.py",
+      "notebook": "02_convection/fin.ipynb"
+    },
+    "radiation_only": {
+      "python": "03_radiation/radiation_only.py",
+      "notebook": "03_radiation/radiation_only.ipynb"
+    },
+    "radiation_convection": {
+      "python": "03_radiation/radiation_convection.py",
+      "notebook": "03_radiation/radiation_convection.ipynb"
+    },
+    "platte_beidseitig": {
+      "python": "04_biot/platte_beidseitig.py",
+      "notebook": "04_biot/platte_beidseitig.ipynb"
+    },
+    "platte_einseitig": {
+      "python": "04_biot/platte_einseitig.py",
+      "notebook": "04_biot/platte_einseitig.ipynb"
+    },
+    "quelle_fest": {
+      "python": "05_waermequellen/quelle_fest.py",
+      "notebook": "05_waermequellen/quelle_fest.ipynb"
+    },
+    "quelle_konvektion": {
+      "python": "05_waermequellen/quelle_konvektion.py",
+      "notebook": "05_waermequellen/quelle_konvektion.ipynb"
+    },
+    "widerstaende": {
+      "python": "06_waermedurchgang/widerstaende.py",
+      "notebook": "06_waermedurchgang/widerstaende.ipynb"
+    },
+    "hauswand": {
+      "python": "06_waermedurchgang/hauswand.py",
+      "notebook": "06_waermedurchgang/hauswand.ipynb"
+    },
+    "gleichstrom": {
+      "python": "07_waermeuebertrager/gleichstrom.py",
+      "notebook": "07_waermeuebertrager/gleichstrom.ipynb"
+    },
+    "gegenstrom": {
+      "python": "07_waermeuebertrager/gegenstrom.py",
+      "notebook": "07_waermeuebertrager/gegenstrom.ipynb"
+    },
+    "eps_ntu": {
+      "python": "07_waermeuebertrager/eps_ntu.py",
+      "notebook": "07_waermeuebertrager/eps_ntu.ipynb"
+    },
+    "kreuzstrom": {
+      "python": "07_waermeuebertrager/kreuzstrom.py",
+      "notebook": "07_waermeuebertrager/kreuzstrom.ipynb"
+    },
+    "phasenwechsel": {
+      "python": "08_kondensation/phasenwechsel.py",
+      "notebook": "08_kondensation/phasenwechsel.ipynb"
+    },
+    "film": {
+      "python": "08_kondensation/film.py",
+      "notebook": "08_kondensation/film.ipynb"
+    },
+    "siedekurve": {
+      "python": "08_kondensation/siedekurve.py",
+      "notebook": "08_kondensation/siedekurve.ipynb"
+    }
+  },
+  "topics": [
+    "C01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08"
+  ]
+}

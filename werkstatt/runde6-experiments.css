@@ -1,0 +1,64 @@
+.experiment-prediction {
+  min-width:0;
+  margin:1rem 0 .75rem;
+  padding:0;
+  border:0;
+}
+.experiment-prediction legend {
+  padding:0;
+  margin-bottom:.5rem;
+  color:var(--heading-blue);
+  font-weight:700;
+}
+.experiment-options { display:grid; gap:.35rem; max-width:55rem; }
+.experiment-option {
+  display:flex;
+  align-items:flex-start;
+  gap:.6rem;
+  padding:.45rem 0;
+  cursor:pointer;
+}
+.experiment-option input {
+  flex:none;
+  width:1.1rem;
+  height:1.1rem;
+  margin:.3rem 0 0;
+  accent-color:var(--blue);
+}
+.experiment-option:has(input:checked) { color:var(--heading-blue); font-weight:650; }
+.experiment-option:has(input:disabled) { cursor:default; }
+.experiment-option input:disabled { opacity:.8; }
+.experiment-option input:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
+.experiment-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem; }
+.experiment-actions .experiment-skip {
+  border:0;
+  padding:.2rem 0;
+  min-height:2.2rem;
+  background:transparent;
+  color:var(--heading-blue);
+  font:inherit;
+  font-size:.85rem;
+  text-decoration:underline;
+  text-underline-offset:.18em;
+  cursor:pointer;
+}
+.experiment-actions .experiment-skip[hidden] { display:none; }
+.experiment-actions .experiment-advanced { margin-left:auto; }
+.experiment-comparison {
+  padding:0 0 .7rem;
+  margin-bottom:.8rem;
+  border-bottom:1px solid var(--line);
+}
+.experiment-comparison dl { display:grid; gap:.4rem; margin:0; }
+.experiment-comparison dl > div { display:grid; grid-template-columns:10rem minmax(0,1fr); gap:.5rem; }
+.experiment-comparison dt { font-weight:700; }
+.experiment-comparison dd { margin:0; }
+.experiment-verdict { font-weight:800; }
+.experiment-verdict.is-correct { color:#227b48; }
+.experiment-verdict.is-incorrect { color:#a23838; }
+.experiment-neutral { margin:0; color:var(--muted); }
+.experiment-card:focus-visible { outline:2px solid var(--blue); outline-offset:5px; }
+@media(max-width:600px) {
+  .experiment-comparison dl > div { grid-template-columns:1fr; gap:.1rem; }
+  .experiment-actions .experiment-advanced { margin-left:0; }
+}

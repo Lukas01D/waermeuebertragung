@@ -1,0 +1,70 @@
+.pilot-advanced { margin: .35rem 0; border: 0; }
+.pilot-advanced > summary { cursor: pointer; font-weight: 600; color: var(--heading-color, #246d98); padding: .25rem 0; }
+.pilot-advanced-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .45rem .75rem; padding-top: .4rem; }
+.pilot-drawing-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; font-size: .78rem; color: #315770; }
+.pilot-drawing-controls > label { display: flex; align-items: center; gap: .4rem; font-weight: 500; min-width: 0; }
+.pilot-compare-toggle { width: 1rem; height: 1rem; flex: none; accent-color: #216b95; }
+.pilot-colour-select { min-width: 0; max-width: 100%; font: inherit; padding: .2rem .35rem; border: 1px solid #c4d8e6; border-radius: 3px; color: #244b67; background: white; }
+.pilot-previous-parameters { flex-basis: 100%; margin: .1rem 0; font-size: .72rem; line-height: 1.45; }
+.pilot-center-comparison { flex-basis: 100%; font-size: .73rem; margin: .2rem 0; }
+.pilot-center-comparison > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .75rem; }
+.pilot-center-comparison dt,.pilot-center-comparison dd { margin: 0; }
+.pilot-drawing-controls [hidden] { display: none; }
+.pilot-center-comparison[hidden],.pilot-previous-parameters[hidden] { display: none !important; }
+@media(max-width: 500px) { .pilot-advanced-fields { grid-template-columns: 1fr; } }
+
+#practice-view .python-pilot[data-compact] .pilot-stage {
+  --pilot-value-columns: 4;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  position: static;
+  top: auto;
+}
+#practice-view .python-pilot[data-compact]:is([data-model="unsteady"],[data-model="heat2d"]) .pilot-stage { --pilot-value-columns: 5; }
+#practice-view .python-pilot[data-compact] .pilot-visual,
+#practice-view .python-pilot[data-compact] .pilot-animation { position: static; top: auto; }
+#practice-view .python-pilot[data-compact] .pilot-animation {
+  grid-row: 2;
+  grid-column: 1;
+  margin: 0;
+  padding: 0;
+  gap: .3rem;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 3.4rem;
+}
+#practice-view .python-pilot[data-compact] .pilot-animation .pilot-actions { justify-content: space-between; }
+#practice-view .python-pilot[data-compact] .pilot-playback-status { min-width: 0; }
+#practice-view .python-pilot[data-compact] .pilot-inspector {
+  grid-row: 3;
+  grid-column: 1;
+  align-self: stretch;
+  max-height: none;
+  overflow: visible;
+  padding: .5rem .65rem;
+}
+#practice-view .python-pilot[data-compact] .pilot-inspector-heading { margin-bottom: .3rem; }
+#practice-view .python-pilot[data-compact] .pilot-inspector :is(.pilot-results,.pilot-compact-values) {
+  grid-template-columns: repeat(var(--pilot-value-columns), minmax(0, 1fr));
+  gap: .3rem .6rem;
+}
+#practice-view .python-pilot[data-compact] .pilot-inspector :is(.pilot-results,.pilot-compact-values) > div {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .05rem;
+}
+#practice-view .python-pilot[data-compact] .pilot-inspector :is(.pilot-direction,.pilot-probe):not(:empty) {
+  margin-top: .3rem !important;
+}
+#practice-view .python-pilot[data-compact] .pilot-inspector .pilot-center-comparison {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: .4rem;
+  padding-top: .4rem;
+  border-top: 1px solid #c4d8e6;
+}
+@media(max-width: 1199px) {
+  #practice-view .python-pilot[data-compact] .pilot-stage { --pilot-value-columns: 4; }
+}
+@media(max-width: 600px) {
+  #practice-view .python-pilot[data-compact] .pilot-stage,
+  #practice-view .python-pilot[data-compact]:is([data-model="unsteady"],[data-model="heat2d"]) .pilot-stage { --pilot-value-columns: 2; }
+  #practice-view .python-pilot[data-compact] .pilot-inspector dd { white-space: normal; overflow-wrap: anywhere; }
+}

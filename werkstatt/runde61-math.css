@@ -1,0 +1,13 @@
+math,
+.formula math,
+.inline-formula math {
+  font-family: "Cambria Math", "STIX Two Math", math, serif;
+}
+
+blockquote .inline-formula {
+  padding-inline-end: .12em;
+}
+
+#simulation-detail .simulation-reference .reference-panel math {
+  font-weight: 400;
+}
